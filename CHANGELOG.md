@@ -1,4 +1,4 @@
-## [Unreleased]
+## [0.1.2]
 
 - Requires Ruby 4.0.10 or later.
 - Built on [dl-core](https://github.com/xoengineering/dl-core) 0.2.
