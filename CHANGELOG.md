@@ -1,3 +1,7 @@
+## [Unreleased]
+
+- Requires Ruby 4.0.10 or later.
+
 ## [0.1.1]
 
 - Built on [dl-core](https://github.com/xoengineering/dl-core) 0.1: the HTTP client, errors, `Author`, `Slug`, sidecar writers, and CLI now come from it instead of copies. No change in behavior or output. `Jstor::Downloader::Client`, `HTTPError`, `Author`, `Slug`, and `Metadata::YAML`/`JSON` still work; they are now `dl-core`'s classes. `Jstor::Downloader::Error` now subclasses `DL::Core::Error`.
